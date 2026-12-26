@@ -108,6 +108,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .foot ul { list-style: none; padding: 0; }
 .foot a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; transition: color 160ms ease; }
 .foot .brand { color: var(--text); }
+.foot .legal { grid-column: 1 / -1; max-width: 75ch; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .nav a:active, .foot a:active { color: var(--accent); }
 
 @media (hover: hover) and (pointer: fine) {

@@ -55,7 +55,8 @@ def page(path, title, desc, body, world="", index=True):
 <div><a class="brand" href="{home}">{MARK}Tri Agent Studio</a><p>Original animated short films.</p></div>
 <ul><li><a href="{r}one-rule-town/">One Rule Town</a></li><li><a href="{r}in-my-town/">In My Town</a></li><li><a href="{r}foxys-forest/">Foxy’s Forest</a></li></ul>
 <ul><li><a href="{r}about/">About</a></li><li><a href="{r}contact/">Contact</a></li></ul>
-<ul><li><a href="{r}privacy/">Privacy policy</a></li><li><a href="{r}terms/">Terms of service</a></li></ul>
+<ul><li><a href="{r}privacy/">Privacy policy</a></li><li><a href="{r}terms/">Terms of service</a></li><li><a href="{r}terms/#rights">Report a rights problem</a></li></ul>
+<p class="legal">© 2026 Tri Agent Studio. All rights reserved. An independent studio, not affiliated with or endorsed by YouTube, Google, GitHub or any other company named here. Their names and marks belong to their owners.</p>
 </footer>
 </body>
 </html>
@@ -121,7 +122,7 @@ page("about/", "About | Tri Agent Studio", "What Tri Agent Studio makes, how the
 <div class="doc"><h1>About the studio</h1><p class="lede">Tri Agent Studio is a small independent animation studio. We make original short films and publish them on three YouTube channels.</p>
 <h2>What we are trying to do</h2><p>Make animated films people finish, remember and send to someone else. We would rather redo a film than release one that almost works.</p>
 <h2>Three channels, three tones</h2><p><a href="{r}one-rule-town/">One Rule Town</a> tells small mysteries. <a href="{r}in-my-town/">In My Town</a> is physical comedy. <a href="{r}foxys-forest/">Foxy’s Forest</a> is for young children. They share a studio, not a formula.</p>
-<h2>How a film is made</h2><p>We write the story, record the voices, stage and animate the scenes in 3D with Blender, then light, mix and edit them on our own computer. Finished films are checked frame by frame, and the ones that fail go back.</p><p>AI tools help us with writing, code, animation and checking. The character voices are synthetic. They are not copies of any real person’s voice.</p>
+<h2>How a film is made</h2><p>We write the story, create the voices, stage and animate the scenes in 3D with Blender, then light, mix and edit them on our own computer. Finished films are checked frame by frame, and the ones that fail go back.</p><p>AI tools help us with writing, code, animation and checking. The character voices are synthetic. They are not copies of any real person’s voice.</p>
 <h2>What we hold ourselves to</h2><ul><li>Our own characters, sets and stories.</li><li>Titles that promise only what the film shows.</li><li>Honest labels for films made for children.</li><li>No bought views, subscribers or comments.</li></ul></div>
 ''')
 
@@ -130,6 +131,7 @@ ISS = f"{REPO}/issues"
 page("contact/", "Contact | Tri Agent Studio", "How to reach Tri Agent Studio about a film, a rights concern or a privacy request.", f'''
 <div class="doc"><h1>Contact</h1><p class="lede">Questions about a film, a rights concern or a privacy request: here is where to send it.</p>
 <h2>Write to the studio</h2>{mail}<p>Open a message on <a href="{ISS}">the website’s public message board on GitHub</a>. It needs a free GitHub account, and anyone can read it, so please leave out personal details.</p>
+<h2>Report a rights problem</h2><p>If you think something of ours uses your work, name, voice or likeness, <a href="{{r}}terms/#rights">here is what to send us</a>.</p>
 <h2>Talk about a film</h2><p>Leave a comment under the film on <a href="{CH["ort"]}">One Rule Town</a> or <a href="{CH["imt"]}">In My Town</a>.</p>
 <h2>No form, on purpose</h2><p>We do not ask for your name, address or email on this site, so there is nothing here to fill in.</p></div>
 ''')
@@ -152,11 +154,13 @@ page("privacy/", "Privacy policy | Tri Agent Studio", "What this website and the
 page("terms/", "Terms of service | Tri Agent Studio", "The terms for using this website and the studio’s YouTube publishing tool.", f'''
 <div class="doc"><h1>Terms of service</h1><p class="lede">These are the terms for using this website and, for the studio itself, its YouTube publishing tool.</p><p class="dim">Last updated {UPDATED}</p>
 <h2>Using this website</h2><p>You are welcome to read it, link to it and share it. Please do not try to break it, or use it to mislead anyone about who made our films.</p>
-<h2>Our films and characters</h2><p>The films, characters, pictures and text on this site belong to Tri Agent Studio unless we say otherwise. You may share links and short quotations. Ask us before you republish, sell or adapt the work. The Archivo typeface is used under the SIL Open Font License.</p>
+<h2>Copyright</h2><p>© 2026 Tri Agent Studio. All rights reserved. The films, characters, pictures, text, logo and design on this site are the work of Tri Agent Studio, except for third-party material, which belongs to its owners. We make some of this work with the help of AI tools, and we claim the rights the law gives us in it.</p><p>You may link to the site, share our YouTube links, and quote or use the work where the law allows it without permission. For anything else, including re-uploading a film, selling or adapting the work, or making products from it, get our written permission first.</p><p>The Archivo typeface belongs to its authors and is used under the SIL Open Font License.</p>
+<h2>Other people’s names and marks</h2><p>Tri Agent Studio is independent. YouTube and Google are trademarks of Google LLC, and GitHub is a trademark of GitHub, Inc. We name them only to say where our films and this site are hosted. No company named here sponsors, endorses or is a partner of the studio.</p><p>The characters and events in our films are fictional. Any resemblance to real people or events is unintended.</p>
+<h2 id="rights">Report a rights problem</h2><p>We take other people’s rights seriously. If you believe something on this site or in one of our films uses your work, name, voice or likeness without permission, tell us through the <a href="{{r}}contact/">contact page</a>. Please include:</p><ul><li>the page or film, with its link, and the moment in the film if there is one;</li><li>what is yours, and where the original can be seen;</li><li>whether you own it or act for the owner.</li></ul><p>We will look into it, and correct or remove what should not be there. The contact page is public, so leave out private details. For a film on YouTube you can also use <a href="https://support.google.com/youtube/answer/2807622">YouTube’s own copyright process</a>.</p>
 <h2>YouTube</h2><p>Our films are shown on YouTube, and the Tri Agent Studio app uses YouTube API Services. By watching there or using the app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 <h2>The Tri Agent Studio app</h2><p>The Tri Agent Studio app, shown on Google’s sign-in screen as Tri Agent Studio, is for the studio’s own channels only. It is not a public service, and no one else is invited to connect an account to it. The <a href="{{r}}privacy/">privacy policy</a> explains what it accesses.</p>
 <h2>Links to other sites</h2><p>We link to YouTube, Google and GitHub. We do not control them, and their terms apply once you are there.</p>
-<h2>No guarantees</h2><p>The site is free and offered as it is. We try to keep it correct and online but cannot promise that it always will be. Nothing here limits rights that the law gives you.</p>
+<h2>No guarantees</h2><p>The site is free and offered as it is, for information and entertainment. We try to keep it correct and online but cannot promise that it always will be.</p><p>As far as the law allows, the studio is not responsible for loss caused by using this site, by it being unavailable, or by other sites we link to. Nothing in these terms removes rights or responsibilities that the law does not let us remove, including your rights as a consumer.</p>
 <h2>Changes and contact</h2><p>We may update these terms and will change the date above when we do. Questions go through the <a href="{{r}}contact/">contact page</a>.</p></div>
 ''')
 
